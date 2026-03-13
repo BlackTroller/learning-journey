@@ -1,0 +1,61 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "SiGit",
+      "SiReadme",
+      "SiCsharp",
+      "FabDocker"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "Setup/Docker Setup.md": {
+    "iconName": "FabDocker",
+    "iconColor": "#0f17f0"
+  },
+  "Cheat Sheet/Docker Cheat Sheet.md": {
+    "iconName": "FabDocker",
+    "iconColor": "#0f17f0"
+  },
+  "Cheat Sheet/Net Cheat Sheet.md": {
+    "iconName": "SiCsharp",
+    "iconColor": "#32005c"
+  },
+  "Setup/dotnet Setup.md": {
+    "iconName": "SiCsharp",
+    "iconColor": "#32005c"
+  },
+  "README.md": "SiReadme",
+  "Setup/Git Setup.md": {
+    "iconName": "SiGit",
+    "iconColor": "#b34700"
+  },
+  "Cheat Sheet/Git Cheat Sheet.md": {
+    "iconName": "SiGit",
+    "iconColor": "#b34700"
+  }
+}

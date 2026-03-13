@@ -1,1 +1,6 @@
+# ignore .obsidian folder
 .obsidian/
+
+# ignore OS relate files
+.DS_Store
+Thumbs.db

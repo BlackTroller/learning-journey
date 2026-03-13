@@ -1,4 +1,4 @@
-**Arch Linux Configuration**
+Step-by-step guide to configure .Net on Arch Linux .
 
 ## Step 1 - Update the System
 

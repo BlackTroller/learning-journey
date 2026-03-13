@@ -1,4 +1,4 @@
-**Arch Linux Configuration**
+Step-by-step guide to configure docker on Arch Linux.
 ## Step 1 - Update the System
 
 Before install anything always update arch linux system and packages to prevent problems in the future
